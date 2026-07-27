@@ -1,0 +1,13 @@
+
+.question-box{
+    background-color: #fff;
+    color:black;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 500px;
+    height:500px;
+    
+    max-height: 600px;
+    max-width: 600px;
+}
